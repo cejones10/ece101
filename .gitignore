@@ -1,0 +1,6 @@
+# local dev / editor / OS cruft — nothing the site needs to run
+.claude/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/

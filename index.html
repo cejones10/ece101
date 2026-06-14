@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spark · ECE 101 Lab</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">⚡ Spark<span class="brand-sub">ECE 101 Lab</span></a>
+    <nav class="topnav">
+      <a href="#/">Home</a>
+      <a href="#/map">Curriculum</a>
+      <a href="#/review">Review<span id="due-badge" class="badge" hidden></span></a>
+    </nav>
+  </header>
+
+  <main id="view" class="view"><!-- rendered by app.js --></main>
+
+  <footer class="foot">
+    <span>Client-side only. Your progress lives in this browser.</span>
+    <button id="reset-btn" class="link-btn" title="Wipe all saved progress">reset progress</button>
+  </footer>
+
+  <!-- engine -->
+  <script src="js/store.js"></script>
+  <script src="js/sims.js"></script>
+  <!-- simulations (each registers a "kind"; drop a file in and add a line) -->
+  <script src="js/sims/resistor-network.js"></script>
+  <script src="js/sims/node-kcl.js"></script>
+  <script src="js/sims/rc-transient.js"></script>
+  <script src="js/sims/rl-transient.js"></script>
+  <script src="js/sims/ac-phasor.js"></script>
+  <script src="js/blocks.js"></script>
+  <script src="js/curriculum.js"></script>
+  <!-- units (drop a file in and add a <script> line) -->
+  <script src="js/units/unit-01-week-01.js"></script>
+  <script src="js/units/unit-02-week-02.js"></script>
+  <script src="js/units/unit-02-week-03.js"></script>
+  <script src="js/units/unit-03-week-04.js"></script>
+  <script src="js/units/unit-03-week-05.js"></script>
+  <script src="js/units/unit-03-week-06.js"></script>
+  <!-- boot -->
+  <script src="js/app.js"></script>
+</body>
+</html>
